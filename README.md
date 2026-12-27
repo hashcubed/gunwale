@@ -9,6 +9,11 @@
   1.0-b7.1 &bull; Keel (Open Sea) &middot; MIT &middot; <a href="https://github.com/Hansolox80/gunwale/releases">Releases</a> &middot; <a href="VERSIONING.md">Versioning</a> &middot; <a href="design.md">Design</a>
 </p>
 
+> **Unofficial development fork — Linux ARM64 work**  
+> This is a community-maintained fork of [Gunwale](https://github.com/Hansolox80/gunwale). Native Linux ARM64 (AArch64) CI, release packaging and updater support are being developed on the [`linux-arm64-release` branch](https://github.com/hashcubed/gunwale/tree/linux-arm64-release) and proposed upstream in [PR #16](https://github.com/Hansolox80/gunwale/pull/16). This work is not yet part of the official upstream project. For canonical project information and official releases, use [Hansolox80/gunwale](https://github.com/Hansolox80/gunwale).
+
+---
+
 Gunwale is an open-source desktop browser written in Rust (`tao` + `wry`, edition 2024). Instead of bundling Chromium, it uses the web engine already installed on your system (WebView2 on Windows, WebKitGTK 4.1 on Linux, WKWebView on macOS) behind a frameless interface made of plain embedded HTML, CSS, and JavaScript. The Windows release binary is about **5.5 MB** (`lto = "fat"`, stripped, no executable packer) with no Electron, Node.js, React, bundler, telemetry, or background update daemon.
 
 ![Gunwale New Tab](docs/screenshots/newtab.png)
